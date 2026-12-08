@@ -1,1 +1,2 @@
-# babu-dhaba-family-restaurant
+# Babu Dhaba & Family Restaurant
+Website project for Web Development assignment.
